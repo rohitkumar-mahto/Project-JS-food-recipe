@@ -1,0 +1,56 @@
+button{
+    font-weight: bold !important;
+    
+}
+#head{
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+    color: yellow;
+    background-color: brown;
+    padding: 2px;
+}
+
+input{
+    width: 20rem;
+    padding: 4px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(70, 44, 44);
+    color: white;
+    font-weight: 600;
+    
+    
+}
+input:focus{
+    outline: none;
+}
+
+img{
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    border: 1px solid yellow;
+    
+}
+.food{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin: 2rem;
+}
+body::-webkit-scrollbar{
+    display: none;
+
+}
+.food{
+     display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  justify-items: stretch;
+  align-items: stretch;
+  gap: 9px;
+
+}
